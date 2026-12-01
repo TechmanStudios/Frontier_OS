@@ -2,10 +2,10 @@
 
 - overall status: pass
 - workflow status: success
-- run id: 46361203935
+- run id: 46585247390
 - branch: main
-- sha: 613df2a7b90ea2ef6b905fb71070b92a8409ba5a
-- generated (UTC): 2026-11-30T05:42:56Z
+- sha: 9a6503e60687713c7ac1bcd2010bc77a0411b65e
+- generated (UTC): 2026-12-01T05:48:02Z
 
 ## Aggregate
 
@@ -16,7 +16,7 @@
 - failures: 0
 - errors: 0
 - skipped: 8
-- time: 280.758
+- time: 287.276
 
 ## JUnit files
 

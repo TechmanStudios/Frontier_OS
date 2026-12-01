@@ -1,11 +1,11 @@
 {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "files_observed": 4,
-  "generated_utc": "2026-11-30T05:42:56Z",
+  "generated_utc": "2026-12-01T05:48:02Z",
   "kind": "infinity_node_daily_aggregate",
   "overall_status": "pass",
   "run_tokens": [
-    "20261130T054256Z"
+    "20261201T054802Z"
   ],
   "runs_observed": 1,
   "schema_version": 1,
@@ -19,6 +19,6 @@
     "skipped": 8,
     "suites": 4,
     "tests": 1496,
-    "time": 280.758
+    "time": 287.276
   }
 }
