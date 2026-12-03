@@ -1,10 +1,10 @@
 # Infinity-node daily aggregate
 
-- day: 2026-12-02
+- day: 2026-12-03
 - overall status: pass
 - runs observed: 1
 - files observed: 4
-- generated (UTC): 2026-12-02T05:47:35Z
+- generated (UTC): 2026-12-03T05:48:20Z
 
 ## Aggregate totals
 
@@ -14,7 +14,7 @@
 - failures: 0
 - errors: 0
 - skipped: 8
-- time: 331.6
+- time: 259.865
 
 ## Status counts
 

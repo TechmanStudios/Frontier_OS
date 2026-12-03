@@ -9,17 +9,17 @@
   "diagnosis_streak_label": "low_variance_candidate",
   "history_window": 8,
   "infinity_node_daily_aggregate": {
-    "aggregate_path": "/home/runner/work/Frontier_OS/Frontier_OS/Exciton-MoA/working_data/infinity_node/daily/2026-12-02/aggregate.json",
-    "day": "2026-12-02",
+    "aggregate_path": "/home/runner/work/Frontier_OS/Frontier_OS/Exciton-MoA/working_data/infinity_node/daily/2026-12-03/aggregate.json",
+    "day": "2026-12-03",
     "files_observed": 4,
-    "generated_utc": "2026-12-02T05:47:35Z",
+    "generated_utc": "2026-12-03T05:48:20Z",
     "overall_status": "pass",
     "runs_observed": 1,
     "schema_version": 1,
     "status_counts": {
       "pass": 1
     },
-    "summary_path": "/home/runner/work/Frontier_OS/Frontier_OS/Exciton-MoA/working_data/infinity_node/daily/2026-12-02/summary.md",
+    "summary_path": "/home/runner/work/Frontier_OS/Frontier_OS/Exciton-MoA/working_data/infinity_node/daily/2026-12-03/summary.md",
     "totals": {
       "errors": 0,
       "failures": 0,
@@ -27,22 +27,22 @@
       "skipped": 8,
       "suites": 4,
       "tests": 1496,
-      "time": 331.6
+      "time": 259.865
     }
   },
   "infinity_node_test_results": {
     "branch": "main",
     "files_observed": 4,
-    "generated_utc": "2026-12-02T05:47:35Z",
+    "generated_utc": "2026-12-03T05:48:20Z",
     "overall_status": "pass",
-    "result_path": "/home/runner/work/Frontier_OS/Frontier_OS/Exciton-MoA/working_data/infinity_node/runs/20261202T054735Z/result.json",
-    "run_id": "46819372649",
-    "run_token": "20261202T054735Z",
-    "run_url": "https://github.com/TechmanStudios/Frontier_OS/actions/runs/46819372649",
+    "result_path": "/home/runner/work/Frontier_OS/Frontier_OS/Exciton-MoA/working_data/infinity_node/runs/20261203T054820Z/result.json",
+    "run_id": "47044997389",
+    "run_token": "20261203T054820Z",
+    "run_url": "https://github.com/TechmanStudios/Frontier_OS/actions/runs/47044997389",
     "schema_version": 1,
-    "sha": "aa838bea02fd99cf814b51042ca847f2299c1061",
+    "sha": "00511ecff9229a2ac51c108dcb377d62865f0573",
     "status": "success",
-    "summary_path": "/home/runner/work/Frontier_OS/Frontier_OS/Exciton-MoA/working_data/infinity_node/runs/20261202T054735Z/summary.md",
+    "summary_path": "/home/runner/work/Frontier_OS/Frontier_OS/Exciton-MoA/working_data/infinity_node/runs/20261203T054820Z/summary.md",
     "totals": {
       "errors": 0,
       "failures": 0,
@@ -50,7 +50,7 @@
       "skipped": 8,
       "suites": 4,
       "tests": 1496,
-      "time": 331.6
+      "time": 259.865
     }
   },
   "last_config_daily": [
@@ -154,6 +154,6 @@
   "safety_clamp": null,
   "safety_clamp_incident_id": null,
   "schema_version": 1,
-  "updated_utc": "2026-12-03T04:17:43Z",
+  "updated_utc": "2026-12-03T05:48:20Z",
   "weak_synchrony_streak": 0
 }
