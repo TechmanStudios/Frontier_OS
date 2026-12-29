@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "files_observed": 4,
-  "generated_utc": "2026-12-28T05:43:26Z",
+  "generated_utc": "2026-12-29T05:46:12Z",
   "junit_files": [
     {
       "errors": 0,
@@ -11,7 +11,7 @@
       "skipped": 2,
       "suites": 1,
       "tests": 374,
-      "time": 62.71
+      "time": 60.862
     },
     {
       "errors": 0,
@@ -21,7 +21,7 @@
       "skipped": 2,
       "suites": 1,
       "tests": 374,
-      "time": 92.681
+      "time": 71.032
     },
     {
       "errors": 0,
@@ -31,7 +31,7 @@
       "skipped": 2,
       "suites": 1,
       "tests": 374,
-      "time": 66.459
+      "time": 70.396
     },
     {
       "errors": 0,
@@ -41,16 +41,16 @@
       "skipped": 2,
       "suites": 1,
       "tests": 374,
-      "time": 94.306
+      "time": 55.296
     }
   ],
   "kind": "infinity_node_test_result",
   "overall_status": "pass",
-  "run_id": "52233412407",
-  "run_token": "20261228T054326Z",
-  "run_url": "https://github.com/TechmanStudios/Frontier_OS/actions/runs/52233412407",
+  "run_id": "52458677994",
+  "run_token": "20261229T054612Z",
+  "run_url": "https://github.com/TechmanStudios/Frontier_OS/actions/runs/52458677994",
   "schema_version": 1,
-  "sha": "fba049c6a188eb6edb35ced9bf3f49c6345ed9a9",
+  "sha": "a9bce3a28ab5ca0e953a301c22ffbd8a092966ae",
   "status": "success",
   "totals": {
     "errors": 0,
@@ -59,6 +59,6 @@
     "skipped": 8,
     "suites": 4,
     "tests": 1496,
-    "time": 316.156
+    "time": 257.586
   }
 }
